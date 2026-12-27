@@ -1,0 +1,335 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Malwa Family Homes</title>
+    <meta name="description" content="Contact Malwa Family Homes to discuss your luxury residential project and architectural vision.">
+
+    <link rel="stylesheet" href="contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+
+    <a href="index.html" class="brand">
+        <div class="brand-mark">MF</div>
+
+        <div class="brand-name">
+            <span>MALWA</span>
+            <small>FAMILY HOMES</small>
+        </div>
+    </a>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">☰</label>
+
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="projects.html">Our Projects</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+<section class="contact-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="eyebrow">LET'S CREATE SOMETHING EXTRAORDINARY</span>
+
+        <h1>Every Great Home<br>
+            <em>Begins With A Conversation.</em>
+        </h1>
+
+        <p>
+            Tell us about your vision. Let's explore
+            the possibilities of creating something
+            truly meaningful together.
+        </p>
+
+        <a href="#contact-form" class="gold-button">
+            START A CONVERSATION <span>↗</span>
+        </a>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>MALWA FAMILY HOMES / CONTACT</span>
+        <span>04 — 04</span>
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="contact-intro">
+
+    <div>
+        <span class="section-label">01 / GET IN TOUCH</span>
+
+        <h2>Let's Talk About<br>
+            <em>Your Next Chapter.</em>
+        </h2>
+    </div>
+
+    <div class="intro-description">
+        <p>
+            Whether you have a clear architectural vision
+            or are simply exploring possibilities, we would
+            love to hear from you.
+        </p>
+
+        <p>
+            Reach out and let's begin a conversation
+            about your next home.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- CONTACT DETAILS + FORM -->
+<section class="contact-main" id="contact-form">
+
+    <div class="contact-details">
+
+        <span class="section-label">02 / CONNECT WITH US</span>
+
+        <h2>A Personal<br>
+            <em>Approach.</em>
+        </h2>
+
+        <p class="details-description">
+            We believe every project deserves a thoughtful
+            conversation and a personal approach.
+        </p>
+
+        <div class="detail-item">
+            <span class="detail-icon">01</span>
+            <div>
+                <small>EMAIL</small>
+                <a href="mailto:info@malwafamilyhomes.com">
+                    info@malwafamilyhomes.com
+                </a>
+            </div>
+        </div>
+
+        <div class="detail-item">
+            <span class="detail-icon">02</span>
+            <div>
+                <small>PHONE</small>
+                <a href="tel:+61000000000">
+                    +61 [Your Phone Number]
+                </a>
+            </div>
+        </div>
+
+        <div class="detail-item">
+            <span class="detail-icon">03</span>
+            <div>
+                <small>LOCATION</small>
+                <p>[Add Business City, Australia]</p>
+            </div>
+        </div>
+
+        <div class="detail-divider"></div>
+
+        <span class="social-label">FOLLOW OUR JOURNEY</span>
+
+        <div class="social-links">
+            <a href="#" aria-label="Instagram">IG ↗</a>
+            <a href="#" aria-label="Facebook">FB ↗</a>
+            <a href="#" aria-label="LinkedIn">IN ↗</a>
+        </div>
+
+    </div>
+
+
+    <!-- ENQUIRY FORM -->
+    <div class="contact-form-box">
+
+        <span class="section-label">03 / YOUR PROJECT STARTS HERE</span>
+
+        <h2>Tell Us Your <em>Vision.</em></h2>
+
+        <form action="https://formsubmit.co/YOUR_EMAIL@example.com" method="POST">
+
+            <input type="hidden" name="_subject" value="New Malwa Family Homes Enquiry">
+            <input type="hidden" name="_captcha" value="true">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="name">YOUR NAME</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">EMAIL ADDRESS</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Your email address" required>
+                </div>
+
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="phone">PHONE NUMBER</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Your contact number">
+                </div>
+
+                <div class="form-group">
+                    <label for="project">PROJECT TYPE</label>
+
+                    <select id="project" name="project" required>
+                        <option value="">Select project type</option>
+                        <option>Luxury Residence</option>
+                        <option>Custom Home</option>
+                        <option>Renovation</option>
+                        <option>Other Enquiry</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="message">TELL US ABOUT YOUR VISION</label>
+
+                <textarea id="message" name="message"
+                    rows="5"
+                    placeholder="Describe your dream home or project..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="form-button">
+                SEND YOUR ENQUIRY <span>↗</span>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- MAP SECTION -->
+<section class="map-section">
+
+    <div class="map-heading">
+
+        <div>
+            <span class="section-label">04 / FIND OUR LOCATION</span>
+
+            <h2>Let's Find<br>
+                <em>Our Way Together.</em>
+            </h2>
+        </div>
+
+        <p>
+            Visit us or explore our location on the map.
+            Replace the sample map with your verified
+            business address before publishing.
+        </p>
+
+    </div>
+
+    <div class="map-frame">
+
+        <iframe
+            src="https://www.google.com/maps?q=Australia&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Malwa Family Homes location map">
+        </iframe>
+
+        <div class="map-label">
+            <span class="map-dot"></span>
+            MALWA FAMILY HOMES
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL CTA -->
+<section class="contact-cta">
+
+    <div class="cta-overlay"></div>
+
+    <div class="cta-content">
+
+        <span class="section-label">YOUR VISION. OUR COMMITMENT.</span>
+
+        <h2>Let's Build<br>
+            <em>Something Timeless.</em>
+        </h2>
+
+        <p>
+            Your dream home deserves a thoughtful beginning.
+        </p>
+
+        <a href="mailto:info@malwafamilyhomes.com" class="gold-button">
+            GET IN TOUCH <span>↗</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="main-footer">
+
+    <div class="footer-brand">
+
+        <div class="footer-logo">MF</div>
+
+        <h3>MALWA FAMILY HOMES</h3>
+
+        <p>DESIGNING A BETTER WAY OF LIVING.</p>
+
+    </div>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="projects.html">Our Projects</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Malwa Family Homes. All Rights Reserved.</span>
+        <span>CRAFTED WITH PURPOSE.</span>
+    </div>
+
+</footer>
+
+</body>
+</html>
